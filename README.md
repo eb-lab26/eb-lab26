@@ -31,10 +31,10 @@
 
 ## 📂 Featured Projects
 *Here are some of my responsive landing pages and web concept layouts:*
-- **[Cars Project](https://eb-lab26.github.io/cars/)** — Web layout with dynamic components.
+- **[figma-curved-envelope](https://github.com/eb-lab26/figma-curved-envelope)** — Figma plugin for curved vector and text deformation.
 - **[Travel Landing](https://eb-lab26.github.io/Trevel/)** — Clean and modern interface for travel inspiration.
 - **[Women's Day Event](https://eb-lab26.github.io/Women-s-Day/)** — Festive responsive landing page.
-- **[Aderkina Designer Portfolio](https://eb-lab26.github.io/Aderkina_designer/))** — Elegant UI concept.
+
 
 <br/>
 
