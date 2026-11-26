@@ -32,7 +32,7 @@
 ## 📂 Featured Projects
 *Here are some of my responsive landing pages and web concept layouts:*
 - **[figma-curved-envelope](https://github.com/eb-lab26/figma-curved-envelope)** — Figma plugin for curved vector and text deformation.
-- **[Travel Landing](https://eb-lab26.github.io/Trevel/)** — Clean and modern interface for travel inspiration.
+- **[Travel Landing](https://eb-lab26.github.io/Trevel/) ([Code](https://github.com/eb-lab26/Trevel))** — Clean and modern interface for travel inspiration.
 - **[Women's Day Event](https://eb-lab26.github.io/Women-s-Day/)** — Festive responsive landing page.
 
 
